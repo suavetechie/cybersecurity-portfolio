@@ -1,5 +1,13 @@
 # Ethical Hacking
 
+* [Course Notes](Course_Notes)
+
+* [Write-ups](Write-ups)
+
+* [Tools](Tools)
+
+* [Other Helpful Resources](Resources)
+
 * My notes on Ethical Hacking:
 
   * [Learn Ethical Hacking From Scratch - Udemy](LearnEthicalHackingFromScratch_Udemy/README.md)
