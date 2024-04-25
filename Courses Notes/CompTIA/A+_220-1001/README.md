@@ -2,12 +2,12 @@
 
 Topics:
 
-* [Hardware and Network Troubleshooting](Troubleshooting/README.md)
-
-* [Hardware](Hardware/README.md)
-
 * [Mobile Devices](Mobile_Devices/README.md)
 
 * [Networking](Networking/README.md)
 
+* [Hardware](Hardware/README.md)
+
 * [Virtualization and Cloud Computing](Virtualization/README.md)
+
+* [Hardware and Network Troubleshooting](Troubleshooting/README.md)
