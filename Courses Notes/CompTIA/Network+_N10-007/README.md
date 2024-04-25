@@ -4,11 +4,11 @@ Topics:
 
 * [Infrastructure](Infrastructure/README.md)
 
-* [Network Operations](NetworkOperations/README.md)
+* [Network Operations](Network_Operations/README.md)
 
-* [Network Security](NetworkSecurity/README.md)
+* [Network Security](Network_Security/README.md)
 
-* [Network Troubleshooting and Tools](NetworkTroubleshooting/README.md)
+* [Network Troubleshooting and Tools](Network_Troubleshooting/README.md)
 
-* [Networking Concepts](NetworkingConcepts/README.md)
+* [Networking Concepts](Networking_Concepts/README.md)
 
