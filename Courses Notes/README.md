@@ -2,11 +2,11 @@ My notes on Ethical Hacking:
 
 * CompTIA
 
-  * [CompTIA A+ 220-1001](CompTIA_220-1001/README.md)
+  * [CompTIA A+ 220-1001](CompTIA/220-1001/README.md)
 
-  * [CompTIA A+ 220-1002](CompTIA_220-1002/README.md)
+  * [CompTIA A+ 220-1002](CompTIA/220-1002/README.md)
 
-  * [CompTIA N10-007 Network+](CompTIA_N10-007/README.md)
+  * [CompTIA N10-007 Network+](CompTIA/N10-007/README.md)
 
 * Ethical Hacking
   
