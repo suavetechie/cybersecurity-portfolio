@@ -8,105 +8,170 @@ Suitable for individuals new to the field or those seeking to refine their exist
 
 Upon completion, you will have established a robust foundation in cybersecurity, equipping you with the knowledge and expertise necessary to tackle advanced challenges and real-world situations.
 
+
 <br>
 
-| Status | Room Title                                                                    | Category            | Write-up                                 |
-| ---    | ---                                                                           | ---                 | ---                                      |
-| ☑      | [Tutorial](https://tryhackme.com/room/tutorial)                               | Intro               |                                          |
-| ☑      | [OpenVPN](https://tryhackme.com/room/openvpn)                                 | Intro               |                                          |
-| ☑      | [Welcome](https://tryhackme.com/jr/welcome)                                   | Intro               | [done](path here)                        |
-| ☑      | [Starting Out In Cyber Sec](https://tryhackme.com/room/startingoutincybersec) | Intro               |                                          |
-| ☑      | [Intro to Researching](https://tryhackme.com/room/introtoresearch)            | Intro               |                                          |
-| ☑      | [Google Dorking](https://tryhackme.com/room/googledorking)                    | Intro               |                                          |
-| ☑      | [The Hacker Methodology](https://tryhackme.com/room/hackermethodology)        | Intro               |                                          |
-| ☑      | [Pentesting Fundamentals](https://tryhackme.com/room/pentestingfundamentals)  | Intro               |                                          |
-| ☑      | [Linux Fundamentals](https://tryhackme.com/module/linux-fundamentals)         | Intro               |                                          |
-| ☑      | [Windows Fundamentals](https://tryhackme.com/module/windows-fundamentals)     | Intro               |                                          |
-| ☑      | [Principles of Security](https://tryhackme.com/room/principlesofsecurity)     | Intro               |                                          |
-| ☑      | [Red Team Fundamentals](https://tryhackme.com/room/redteamfundamentals)       | Intro               |                                          |
-| ☑      | [Tmux](https://tryhackme.com/room/rptmux)                                     | Tooling             |                                          |
-| ☑      | [Nmap](https://tryhackme.com/room/furthernmap)                                | Tooling             |                                          |
-| ☑      | [Metasploit: Introduction](https://tryhackme.com/room/metasploitintro)        | Tooling             |                                          |
-| ☑      | [Hydra](https://tryhackme.com/room/hydra)                                     | Tooling             |                                          |
-| ☑      | [Linux PrivEsc](https://tryhackme.com/room/linuxprivesc)                      | Tooling             | [done](path here)                        |
-| ☑      | [Shodan.io](https://tryhackme.com/room/shodan)                                | Tooling             |                                          |
-| ☑      | [RustScan](https://tryhackme.com/room/rustscan)                               | Tooling             | [done](path here)                        |
-| ☑      | [Burp Suite: The Basics](https://tryhackme.com/room/burpsuitebasics)          | Tooling             |                                          |
-| ☑      | [Burp Suite: Repeater](https://tryhackme.com/room/burpsuiterepeater)          | Tooling             |                                          |
-| ☐      | [Introduction to OWASP ZAP](https://tryhackme.com/room/learnowaspzap)         | Tooling             |                                          |
-| ☑      | [OHsint](https://tryhackme.com/room/ohsint)                                   | CTF                 |                                          |
-| ☑      | [Vulnversity](https://tryhackme.com/room/vulnversity)                         | CTF                 | [done](path here)                        |
-| ☑      | [Blue](https://tryhackme.com/room/blue)                                       | CTF                 |                                          |
-| ☑      | [Simple CTF](https://tryhackme.com/room/easyctf)                              | CTF                 | [done](path here)                        |
-| ☑      | [Bounty Hacker](https://tryhackme.com/room/cowboyhacker)                      | CTF                 | [done](path here)                        |
-| ☑      | [Brute It](https://tryhackme.com/room/bruteit)                                | CTF                 |                                          |
-| ☑      | [Fowsniff CTF](https://tryhackme.com/room/ctf)                                | CTF                 |                                          |
-| ☑      | [Agent Sudo](https://tryhackme.com/room/agentsudoctf)                         | CTF                 |                                          |
-| ☐      | [The Cod Caper](https://tryhackme.com/room/thecodcaper)                       | CTF                 |                                          |
-| ☐      | [Ice](https://tryhackme.com/room/ice)                                         | CTF                 |                                          |
-| ☑      | [Lazy Admin](https://tryhackme.com/room/lazyadmin)                            | CTF                 | [done](path here)                        |
-| ☑      | [Basic Pentesting](https://tryhackme.com/room/basicpentestingjt)              | CTF                 |                                          |
-| ☐      | [Post Exploitation Basics](https://tryhackme.com/room/postexploit)            | CTF                 |                                          |
-| ☑      | [Dogcat](https://tryhackme.com/room/dogcat)                                   | CTF                 |                                          |
-| ☐      | [LFI basics](https://tryhackme.com/room/lfibasics)                            | CTF                 |                                          |
-| ☐      | [Buffer Overflow Prep](https://tryhackme.com/room/bufferoverflowprep)         | CTF                 |                                          |
-| ☐      | [Break out the cage](https://tryhackme.com/room/breakoutthecage1)             | CTF                 |                                          |
-| ☑      | [Lian Yu](https://tryhackme.com/room/lianyu)                                  | CTF                 | [done](path here)                        |
-| ☑      | [Year of the Rabbit](https://tryhackme.com/room/yearoftherabbit)              | CTF                 |                                          |
-| ☑      | [Mr Robot CTF](https://tryhackme.com/room/mrrobot)                            | CTF                 |                                          |
-| ☑      | [Internal](https://tryhackme.com/room/internal)                               | CTF                 |                                          |
-| ☑      | [Crack the hash](https://tryhackme.com/room/crackthehash)                     | Cryptography        |                                          |
-| ☑      | [Walking An Application](https://tryhackme.com/room/walkinganapplication)     | Web                 |                                          |
-| ☑      | [OWASP Top 10](https://tryhackme.com/room/owasptop10)                         | Web                 |                                          |
-| ☐      | [OWASP Top 10 - 2021](https://tryhackme.com/room/owasptop102021)              | Web                 |                                          |
-| ☐      | [OWASP Juice Shop](https://tryhackme.com/room/owaspjuiceshop)                 | Web                 |                                          |
-| ☑      | [Ignite](https://tryhackme.com/room/ignite)                                   | Web                 |                                          |
-| ☑      | [Overpass](https://tryhackme.com/room/overpass)                               | Web                 |                                          |
-| ☐      | [DevelPy](https://tryhackme.com/room/bsidesgtdevelpy)                         | Web                 |                                          |
-| ☐      | [Jack of all trades](https://tryhackme.com/room/jackofalltrades)              | Web                 |                                          |
-| ☐      | [Bolt](https://tryhackme.com/room/bolt)                                       | Web                 |                                          |
-| ☑      | [SQL Injection](https://tryhackme.com/room/sqlinjectionlm)                    | Web                 |                                          |
-| ☑      | [Reversing ELF](https://tryhackme.com/room/reverselfiles)                     | Reverse Engineering |                                          |
-| ☐      | [Dumping Router Firmware](https://tryhackme.com/room/rfirmware)               | Reverse Engineering |                                          |
-| ☐      | [Brainpam 1](https://tryhackme.com/room/brainpan)                             | Reverse Engineering |                                          |
-| ☑      | [Introduction to Networking](https://tryhackme.com/room/introtonetworking)    | Networking          |                                          |
-| ☑      | [Intro to LAN](https://tryhackme.com/room/introtolan)                         | Networking          |                                          |
-| ☑      | [HTTP in detail](https://tryhackme.com/room/httpindetail)                     | Networking          |                                          |
-| ☑      | [DNS in detail](https://tryhackme.com/room/dnsindetail)                       | Networking          |                                          |
-| ☑      | [Smag Grotto](https://tryhackme.com/room/smaggrotto)                          | Networking          |                                          |
-| ☐      | [Overpass 2 - Hacked](https://tryhackme.com/room/overpass2hacked)             | Networking          |                                          |
-| ☑      | [Sudo Security Bypass](https://tryhackme.com/room/sudovulnsbypass)            | PrivEsc             |                                          |
-| ☑      | [Sudo Buffer Overflow](https://tryhackme.com/room/sudovulnsbof)               | PrivEsc             |                                          |
-| ☐      | [Windows Privesc](https://tryhackme.com/room/windows10privesc)                | PrivEsc             |                                          |
-| ☐      | [Windows Privesc Arena](https://tryhackme.com/room/windowsprivescarena)       | PrivEsc             |                                          |
-| ☑      | [Linux Privesc Arena](https://tryhackme.com/room/linuxprivescarena)           | PrivEsc             |                                          |
-| ☑      | [Linux Privilege Escalation](https://tryhackme.com/room/linprivesc)           | PrivEsc             |                                          |
-| ☐      | [Blaster](https://tryhackme.com/room/blaster)                                 | PrivEsc             |                                          |
-| ☐      | [Ignite](https://tryhackme.com/room/ignite)                                   | PrivEsc             |                                          |
-| ☑      | [Kenobi](https://tryhackme.com/room/kenobi)                                   | PrivEsc             |                                          |
-| ☑      | [c4ptur3-th3-fl4g](https://tryhackme.com/room/c4ptur3th3fl4g)                 | PrivEsc             |                                          |
-| ☑      | [Pickle Rick](https://tryhackme.com/room/picklerick)                          | PrivEsc             | [done](path here)                        |
-| ☐      | [Overpass 3 - Hosting](https://tryhackme.com/room/overpass3hosting)           | PrivEsc             |                                          |
-| ☐      | [Active Directory Basics](https://tryhackme.com/room/winadbasics)             | Windows             |                                          |
-| ☐      | [Attacktive Directory](https://tryhackme.com/room/attacktivedirectory)        | Windows             |                                          |
-| ☐      | [Retro](https://tryhackme.com/room/retro)                                     | Windows             |                                          |
-| ☐      | [Blue Print](https://tryhackme.com/room/blueprint)                            | Windows             |                                          |
-| ☐      | [Anthem](https://tryhackme.com/room/anthem)                                   | Windows             |                                          |
-| ☐      | [Relevant](https://tryhackme.com/room/relevant)                               | Windows             |                                          |
-| ☑      | [Advent of Cyber Year 1](https://tryhackme.com/room/25daysofchristmas)        | Other               |                                          |
-| ☑      | [Advent of Cyber Year 2](https://tryhackme.com/room/adventofcyber2)           | Other               |                                          |
-| ☑      | [Advent of Cyber Year 3](https://tryhackme.com/room/adventofcyber3)           | Other               |                                          |
-| ☑      | [Advent of Cyber Year 4](https://tryhackme.com/room/adventofcyber4)           | Other               |                                          |
 
-<!-- Rooms that where made private: -->
-<!-- | ☑      | [Crash Course Pentesting](https://tryhackme.com/room/ccpentesting)       | Intro               |                                          | -->
-<!-- | ☐      | [Sublist3r](https://tryhackme.com/room/rpsublist3r)                      | Tooling             |                                          | -->
-<!-- | ☐      | [Web Scanning](https://tryhackme.com/room/rpwebscanning)                 | Tooling             |                                          | -->
-<!-- | ☐      | [Intro to x86 64](https://tryhackme.com/room/introtox8664)               | Reverse Engineering |                                          | -->
-<!-- | ☐      | [CC Ghidra](https://tryhackme.com/room/ccghidra)                         | Reverse Engineering |                                          | -->
-<!-- | ☐      | [CC Radare2](https://tryhackme.com/room/ccradare2)                       | Reverse Engineering |                                          | -->
-<!-- | ☐      | [CC Steganography](https://tryhackme.com/room/ccstego)                   | Reverse Engineering |                                          | -->
-<!-- | ☐      | [Reverse Engineering](https://tryhackme.com/room/reverseengineering)     | Reverse Engineering |                                          | -->
+| Status |	Room Title	                                                                                                                     |Difficulty          
+| ---    |	---	                                                                                                                             |---                 
+| ☑      |	[Active Directory Basics]()                                                                                                      | Easy
+| ☑      |	[Advent of Cyber 1]()                                                                                                            | Easy
+| ☑      |	[Advent of Cyber 2]()                                                                                                            | Easy
+| ☑      |	[Advent of Cyber 3]()                                                                                                            | Easy
+| ☑      |	[Agent Sudo]()                                                                                                                   | Easy
+| ☑      |	[Agent T]()                                                                                                                      | Easy
+| ☑      |	[Alfred	]()                                                                                                                      | Easy
+| ☑      |	[Anonforce]()                                                                                                                    | Easy
+| ☑      |	[Anthem]()                                                                                                                       | Easy
+| ☑      |	[Archangel]()                                                                                                                    | Easy
+| ☑      |	[Atlas]()                                                                                                                        | Easy
+| ☑      |	[Attacking Kerberos]()                                                                                                           | Easy
+| ☑      |	[Bounty Hacker]()                                                                                                                | Easy
+| ☑      |	[Break Out The Cage]()                                                                                                           | Easy
+| ☑      |	[Brute It]()                                                                                                                     | Easy
+| ☑      |	[Buffer Overflow Prep]()                                                                                                         | Easy
+| ☑      |	[c4ptur3-th3-fl4g]()                                                                                                             | Easy
+| ☑      |	[ColddBox]()                                                                                                                     | Easy
+| ☑      |	[Committed]()                                                                                                                    | Easy
+| ☑      |	[Couch]()                                                                                                                        | Easy
+| ☑      |	[Crack The Hash]()                                                                                                               | Easy
+| ☑      |	[Creative]()                                                                                                                     | Easy
+| ☑      |	[Cyborg]()                                                                                                                       | Easy
+| ☑      |	[Dav]()                                                                                                                          | Easy
+| ☑      |	[Disgruntled]()                                                                                                                  | Easy
+| ☑      |	[Easy Peasy]()                                                                                                                   | Easy
+| ☑      |	[Enumeration]()                                                                                                                  | Easy
+| ☑      |	[Expose]()                                                                                                                       | Easy
+| ☑      |	[ffuf]()                                                                                                                         | Easy
+| ☑      |	[Fowsniff CTF]()                                                                                                                 | Easy
+| ☑      |	[Gallery]()                                                                                                                      | Easy
+| ☑      |	[Game Zone]()                                                                                                                    | Easy
+| ☑      |	[Gaming Server]()                                                                                                                | Easy
+| ☑      |	[h4cked]()                                                                                                                       | Easy
+| ☑      |	[Hacker vs. Hacker]()                                                                                                            | Easy
+| ☑      |	[Hacking with PowerShell]()                                                                                                      | Easy
+| ☑      |	[Heartbleed]()                                                                                                                   | Easy
+| ☑      |	[Ignite]()                                                                                                                       | Easy
+| ☑      |	[Investigating Windows]()                                                                                                        | Easy
+| ☑      |	[Jack-of-All-Trades]()                                                                                                           | Easy
+| ☑      |	[Kiba]()                                                                                                                         | Easy
+| ☑      |	[Lazy Admin]()                                                                                                                   | Easy
+| ☑      |	[Lian_Yu]()                                                                                                                      | Easy
+| ☑      |	[Library]()                                                                                                                      | Easy
+| ☑      |	[Linux Forensics]()                                                                                                              | Easy
+| ☑      |	[Madness]()                                                                                                                      | Easy
+| ☑      |	[MAL: Malware Introductory]()                                                                                                    | Easy
+| ☑      |	[MAL: REMnux - The Redux]()                                                                                                      | Easy
+| ☑      |	[MAL: Strings]()                                                                                                                 | Easy
+| ☑      |	[Microsoft Windows Hardening]()                                                                                                  | Easy
+| ☑      |	[Mustacchio]()                                                                                                                   | Easy
+| ☑      |	[OhSINT]()                                                                                                                       | Easy
+| ☑      |	[Osquery]()                                                                                                                      | Easy
+| ☑      |	[Osquery: The Basics]()                                                                                                          | Easy
+| ☑      |	[Overpass]()                                                                                                                     | Easy
+| ☑      |	[Overpass 2 - Hacked]()                                                                                                          | Easy
+| ☑      |	[Plotted-TMS]()                                                                                                                  | Easy
+| ☑      |	[Post-Exploitation Basics]()                                                                                                     | Easy
+| ☑      |	[Poster]()                                                                                                                       | Easy
+| ☑      |	[PrintNightmare, Again!]()                                                                                                       | Easy
+| ☑      |	[Red Team Recon]()                                                                                                               | Easy
+| ☑      |	[Res]()                                                                                                                          | Easy
+| ☑      |	[RootMe]()                                                                                                                       | Easy
+| ☑      |	[Sakura Room]()                                                                                                                  | Easy
+| ☑      |	[Searchlight - IMINT]()                                                                                                          | Easy
+| ☑      |	[SimpleCTF]()                                                                                                                    | Easy
+| ☑      |	[Skynet]()                                                                                                                       | Easy
+| ☑      |	[Smag Grotto]()                                                                                                                  | Easy
+| ☑      |	[Source]()                                                                                                                       | Easy
+| ☑      |	[Sysmon]()                                                                                                                       | Easy
+| ☑      |	[Thompson]()                                                                                                                     | Easy
+| ☑      |	[Threat Intelligence Tools]()                                                                                                    | Easy
+| ☑      |	[tomghost]()                                                                                                                     | Easy
+| ☑      |	[ToolsRus]()                                                                                                                     | Easy
+| ☑      |	[TryHack3M: Bricks Heist]()                                                                                                      | Easy
+| ☑      |	[VulnNet: Roasted]()                                                                                                             | Easy
+| ☑      |	[WebOSINT]()                                                                                                                     | Easy
+| ☑      |	[Wgel CTF]()                                                                                                                     | Easy
+| ☑      |	[Wreath]()                                                                                                                       | Easy
+| ☑      |	[Year of the Rabbit]()                                                                                                           | Easy
+| ☑      |	[Anonymous]()                                                                                                                    | Medium
+| ☑      |	[Attacktive Directory]()                                                                                                         | Medium
+| ☑      |	[AV Evasion: Shellcode]()                                                                                                        | Medium
+| ☑      |	[Biohazard]()                                                                                                                    | Medium
+| ☑      |	[Blog]()                                                                                                                         | Medium
+| ☑      |	[Boiler CTF]()                                                                                                                   | Medium
+| ☑      |	[Brainstorm]()                                                                                                                   | Medium
+| ☑      |	[Breaching Active Directory]()                                                                                                   | Medium
+| ☑      |	[Brim]()                                                                                                                         | Medium
+| ☑      |	[Bypassing UAC]()                                                                                                                | Medium
+| ☑      |	[CMesS]()                                                                                                                        | Medium
+| ☑      |	[ConvertMyVideo]()                                                                                                               | Medium
+| ☑      |	[Crack The Hash Level 2]()                                                                                                       | Medium
+| ☑      |	[DAST]()                                                                                                                         | Medium
+| ☑      |	[Disk Analysis & Autopsy]()                                                                                                      | Medium
+| ☑      |	[Dissecting PE Headers]()                                                                                                        | Medium
+| ☑      |	[dogcat]()                                                                                                                       | Medium
+| ☑      |	[Empline]()                                                                                                                      | Medium
+| ☑      |	[Enumerating Active Directory]()                                                                                                 | Medium
+| ☑      |	[Evading Logging and Monitoring]()	                                                                                             | Medium
+| ☑      |	[Exploiting Active Directory]()                                                                                                  | Medium
+| ☑      |	[Firewalls]()                                                                                                                    | Medium
+| ☑      |	[GoldenEye]()                                                                                                                    | Medium
+| ☑      |	[HA Joker CTF]()                                                                                                                 | Medium
+| ☑      |	[HackPark]()                                                                                                                     | Medium
+| ☑      |	[Intro to C2]()                                                                                                                  | Medium
+| ☑      |	[Intro to Malware Analysis]()                                                                                                    | Medium
+| ☑      |	[Introduction To Cryptography]()                                                                                                 | Medium
+| ☑      |	[KAPE]()                                                                                                                         | Medium
+| ☑      |	[Living Off The Land]()                                                                                                          | Medium
+| ☑      |	[Looking Glass]()                                                                                                                | Medium
+| ☑      |	[Madeye's Castle]()                                                                                                              | Medium
+| ☑      |	[Mr Robot CTF]()                                                                                                                 | Medium
+| ☑      |	[Network Security Solutions]()                                                                                                   | Medium
+| ☑      |	[New Hire Old Artifacts]()                                                                                                       | Medium
+| ☑      |	[Obfuscation Principles]()                                                                                                       | Medium
+| ☑      |	[Oh My WebServer]()                                                                                                              | Medium
+| ☑      |	[Ollie]()                                                                                                                        | Medium
+| ☑      |	[Olympus]()                                                                                                                      | Medium
+| ☑      |	[Persisting Active Directory]()                                                                                                  | Medium
+| ☑      |	[Phishing]()                                                                                                                     | Medium
+| ☑      |	[PrintNightmare]()                                                                                                               | Medium
+| ☑      |	[PrintNightmare, thrice!]()                                                                                                      | Medium
+| ☑      |	[RazorBlack]()                                                                                                                   | Medium
+| ☑      |	[Redline]()                                                                                                                      | Medium
+| ☑      |	[Relevant]()                                                                                                                     | Medium
+| ☑      |	[Signature Evasion]()                                                                                                            | Medium
+| ☑      |	[Solar, exploiting log4j]()                                                                                                      | Medium
+| ☑      |	[Sustah]()                                                                                                                       | Medium
+| ☑      |	[Tactical Detection]()                                                                                                           | Medium
+| ☑      |	[Tempest]()                                                                                                                      | Medium
+| ☑      |	[Tokyo Ghoul]()                                                                                                                  | Medium
+| ☑      |	[TryHack3M: Subscribe]()                                                                                                         | Medium
+| ☑      |	[UltraTech]()                                                                                                                    | Medium
+| ☑      |	[Unattended]()                                                                                                                   | Medium
+| ☑      |	[Velociraptor]()                                                                                                                 | Medium
+| ☑      |	[Warzone 1]()                                                                                                                    | Medium
+| ☑      |	[Warzone 2]()                                                                                                                    | Medium
+| ☑      |	[Watcher]()                                                                                                                      | Medium
+| ☑      |	[Wekor]()                                                                                                                        | Medium
+| ☑      |	[Windows Forensics 1]()                                                                                                          | Medium
+| ☑      |	[Windows Forensics 2]()                                                                                                          | Medium
+| ☑      |	[Windows Internals]()                                                                                                            | Medium
+| ☑      |	[Windows Local Persistence]()                                                                                                    | Medium
+| ☑      |	[Windows Privilege Escalation]()                                                                                                 | Medium
+| ☑      |	[Wireshark: Traffic Analysis]()                                                                                                  | Medium
+| ☑      |	[Wonderland]()                                                                                                                   | Medium
+| ☑      |	[Zeek]()                                                                                                                         | Medium
+| ☑      |	[Zeek Exercises]()                                                                                                               | Medium
+| ☑      |	[Abusing Windows Internals]()                                                                                                    | Hard
+| ☑      |	[Daily Bugle]()                                                                                                                  | Hard
+| ☑      |	[Data Exfiltration]()                                                                                                            | Hard
+| ☑      |	[Holo]()                                                                                                                         | Hard
+| ☑      |	[Password Attacks]()                                                                                                             | Hard
+| ☑      |	[Retro]()                                                                                                                        | Hard
+| ☑      |	[Runtime Detection Evasion]()                                                                                                    | Hard
+| ☑      |	[Zero Logon]()                                                                                                                   | Hard
+
 
 <br>
 
@@ -119,4 +184,7 @@ Upon completion, you will have established a robust foundation in cybersecurity,
   - Create your challenge rooms for TryHackMe.
   - Join the TryHackMe King of the Hill (KOTH) challenges, check out my [KOTH toolkit repository](link), for a collection of tools and scripts to help you win.
   - Sign up to other platforms such as [CTF time](https://ctftime.org/) and take part in competitive CTFs.
+
+
+
 
