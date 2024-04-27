@@ -14,7 +14,7 @@ Upon completion, you will have established a robust foundation in cybersecurity,
 
 | Status |	Room Title	                                                                                                                     |Difficulty          
 | ---    |	---	                                                                                                                             |---                 
-| ☑      |	[Active Directory Basics]()                                                                                                      | Easy
+| ☑      |	[Active Directory Basics](/Write-ups/ActiveDirectoryBasics.md)                                                                   | Easy
 | ☑      |	[Advent of Cyber 1]()                                                                                                            | Easy
 | ☑      |	[Advent of Cyber 2]()                                                                                                            | Easy
 | ☑      |	[Advent of Cyber 3]()                                                                                                            | Easy
