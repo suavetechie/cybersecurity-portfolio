@@ -5,6 +5,7 @@
 
 ```nmap -T4 -p- -A 10.10.142.89```
 
+```shell
 PORT      STATE    SERVICE    VERSION
 21/tcp    open     ftp        vsftpd 3.0.3
 22/tcp    open     ssh        OpenSSH 7.6p1 Ubuntu 4ubuntu0.3 (Ubuntu Linux; protocol 2.0)
@@ -34,6 +35,7 @@ http-title: Annoucement
 56448/tcp filtered unknown
 65066/tcp filtered unknown
 Service Info: OSs: Unix, Linux; CPE: cpe:/o:linux:linux_kernel
+```
 
 </details>
 
