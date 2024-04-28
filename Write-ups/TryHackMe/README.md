@@ -53,39 +53,39 @@ Upon completion, you will have established a robust foundation in cybersecurity,
 | ☑      |	[Heartbleed](Write-ups/Heartbleed.md)                                                                                            | Easy
 | ☑      |	[Ignite](Write-ups/Ignite.md)                                                                                                    | Easy
 | ☑      |	[Investigating Windows](Write-ups/InvestigatingWindows.md)                                                                       | Easy
-| ☑      |	[Jack-of-All-Trades]()                                                                                                           | Easy
-| ☑      |	[Kiba]()                                                                                                                         | Easy
-| ☑      |	[Lazy Admin]()                                                                                                                   | Easy
-| ☑      |	[Lian_Yu]()                                                                                                                      | Easy
-| ☑      |	[Library]()                                                                                                                      | Easy
-| ☑      |	[Linux Forensics]()                                                                                                              | Easy
-| ☑      |	[Madness]()                                                                                                                      | Easy
-| ☑      |	[MAL: Malware Introductory]()                                                                                                    | Easy
-| ☑      |	[MAL: REMnux - The Redux]()                                                                                                      | Easy
-| ☑      |	[MAL: Strings]()                                                                                                                 | Easy
-| ☑      |	[Microsoft Windows Hardening]()                                                                                                  | Easy
-| ☑      |	[Mustacchio]()                                                                                                                   | Easy
-| ☑      |	[OhSINT]()                                                                                                                       | Easy
-| ☑      |	[Osquery]()                                                                                                                      | Easy
-| ☑      |	[Osquery: The Basics]()                                                                                                          | Easy
-| ☑      |	[Overpass]()                                                                                                                     | Easy
-| ☑      |	[Overpass 2 - Hacked]()                                                                                                          | Easy
-| ☑      |	[Plotted-TMS]()                                                                                                                  | Easy
-| ☑      |	[Post-Exploitation Basics]()                                                                                                     | Easy
-| ☑      |	[Poster]()                                                                                                                       | Easy
-| ☑      |	[PrintNightmare, Again!]()                                                                                                       | Easy
-| ☑      |	[Red Team Recon]()                                                                                                               | Easy
-| ☑      |	[Res]()                                                                                                                          | Easy
-| ☑      |	[RootMe]()                                                                                                                       | Easy
-| ☑      |	[Sakura Room]()                                                                                                                  | Easy
-| ☑      |	[Searchlight - IMINT]()                                                                                                          | Easy
-| ☑      |	[SimpleCTF]()                                                                                                                    | Easy
-| ☑      |	[Skynet]()                                                                                                                       | Easy
-| ☑      |	[Smag Grotto]()                                                                                                                  | Easy
-| ☑      |	[Source]()                                                                                                                       | Easy
-| ☑      |	[Sysmon]()                                                                                                                       | Easy
-| ☑      |	[Thompson]()                                                                                                                     | Easy
-| ☑      |	[Threat Intelligence Tools]()                                                                                                    | Easy
+| ☑      |	[Jack-of-All-Trades](Write-ups/JackOfAllTrades.md)                                                                               | Easy
+| ☑      |	[Kiba](Write-ups/Kiba.md)                                                                                                        | Easy
+| ☑      |	[Lazy Admin](Write-ups/LazyAdmin.md)                                                                                             | Easy
+| ☑      |	[Lian_Yu](Write-ups/LianYu.md)                                                                                                   | Easy
+| ☑      |	[Library](Write-ups/Library.md)                                                                                                  | Easy
+| ☑      |	[Linux Forensics](Write-ups/LinuxForensics.md)                                                                                   | Easy
+| ☑      |	[Madness](Write-ups/Madness.md)                                                                                                  | Easy
+| ☑      |	[MAL: Malware Introductory](Write-ups/MalwareIntroductory.md)                                                                    | Easy
+| ☑      |	[MAL: REMnux - The Redux](Write-ups/REMnux.md)                                                                                   | Easy
+| ☑      |	[MAL: Strings](Write-ups/Strings.md)                                                                                             | Easy
+| ☑      |	[Microsoft Windows Hardening](Write-ups/MicrosoftWindowsHardening.md)                                                            | Easy
+| ☑      |	[Mustacchio](Write-ups/Mustacchio.md)                                                                                            | Easy
+| ☑      |	[OhSINT](Write-ups/OhSINT.md)                                                                                                    | Easy
+| ☑      |	[Osquery](Write-ups/Osquery.md)                                                                                                  | Easy
+| ☑      |	[Osquery: The Basics](Write-ups/OsqueryBasics.md)                                                                                | Easy
+| ☑      |	[Overpass](Write-ups/Overpass.md)                                                                                                | Easy
+| ☑      |	[Overpass 2 - Hacked](Write-ups/Overpass2Hacked.md)                                                                              | Easy
+| ☑      |	[Plotted-TMS](Write-ups/PlottedTMS.md)                                                                                           | Easy
+| ☑      |	[Post-Exploitation Basics](Write-ups/PostExploitationBasics.md)                                                                  | Easy
+| ☑      |	[Poster](Write-ups/Poster.md)                                                                                                    | Easy
+| ☑      |	[PrintNightmare, Again!](Write-ups/PrintNightmareAgain.md)                                                                       | Easy
+| ☑      |	[Red Team Recon](Write-ups/RedTeamRecon.md)                                                                                      | Easy
+| ☑      |	[Res](Write-ups/Res.md)                                                                                                          | Easy
+| ☑      |	[RootMe](Write-ups/RootMe.md)                                                                                                    | Easy
+| ☑      |	[Sakura Room](Write-ups/SakuraRoom.md)                                                                                           | Easy
+| ☑      |	[Searchlight - IMINT](Write-ups/SearchlightIMINT.md)                                                                             | Easy
+| ☑      |	[SimpleCTF](Write-ups/SimpleCTF.md)                                                                                              | Easy
+| ☑      |	[Skynet](Write-ups/Skynet.md)                                                                                                    | Easy
+| ☑      |	[Smag Grotto](Write-ups/SmagGrotto.md)                                                                                           | Easy
+| ☑      |	[Source](Write-ups/Source.md)                                                                                                    | Easy
+| ☑      |	[Sysmon](Write-ups/Sysmon.md)                                                                                                    | Easy
+| ☑      |	[Thompson](Write-ups/Thompson.md)                                                                                                | Easy
+| ☑      |	[Threat Intelligence Tools](Write-ups/ThreatIntelligenceTools.md)                                                                | Easy
 | ☑      |	[tomghost]()                                                                                                                     | Easy
 | ☑      |	[ToolsRus]()                                                                                                                     | Easy
 | ☑      |	[TryHack3M: Bricks Heist]()                                                                                                      | Easy
