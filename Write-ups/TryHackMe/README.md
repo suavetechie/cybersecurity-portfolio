@@ -56,7 +56,7 @@ Upon completion, you will have established a robust foundation in cybersecurity,
 | ☑      |	[Jack-of-All-Trades](Write-ups/JackOfAllTrades.md)                                                                               | Easy
 | ☑      |	[Kiba](Write-ups/Kiba.md)                                                                                                        | Easy
 | ☑      |	[Lazy Admin](Write-ups/LazyAdmin.md)                                                                                             | Easy
-| ☑      |	[Lian_Yu](Write-ups/LianYu.md)                                                                                                   | Easy
+| ☑      |	[Lian_Yu](Write-ups/Lian_Yu.md)                                                                                                  | Easy
 | ☑      |	[Library](Write-ups/Library.md)                                                                                                  | Easy
 | ☑      |	[Linux Forensics](Write-ups/LinuxForensics.md)                                                                                   | Easy
 | ☑      |	[Madness](Write-ups/Madness.md)                                                                                                  | Easy
