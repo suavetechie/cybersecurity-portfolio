@@ -64,7 +64,7 @@ cat /root/root.txt
 
 4. Compromise the machine and locate user.txt - THM{1s_easy_pwn3d_k1bana_w1th_rce}
 
-5. How would you recursively list all of these capabilities?
+5. How would you recursively list all of these capabilities? - getcap -r /
 
 6. Escalate privileges and obtain root.txt - THM{pr1v1lege_escalat1on_us1ng_capab1l1t1es}
 ```
