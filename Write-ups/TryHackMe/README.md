@@ -49,7 +49,7 @@ Upon completion, you will have established a robust foundation in cybersecurity,
 | ☑      |	[Gaming Server](Write-ups/GamingServer.md)                                                                                       | Easy
 | ☑      |	[h4cked](Write-ups/h4cked.md)                                                                                                    | Easy
 | ☑      |	[Hacker vs. Hacker](Write-ups/HackerVsHacker.md)                                                                                 | Easy
-| ☑      |	[Hacking with PowerShell](Write-ups/HackingWithPowershell.md)                                                                    | Easy
+| ☑      |	[Hacking with PowerShell](Write-ups/HackingWithPowerShell.md)                                                                    | Easy
 | ☑      |	[Heartbleed](Write-ups/Heartbleed.md)                                                                                            | Easy
 | ☑      |	[Ignite](Write-ups/Ignite.md)                                                                                                    | Easy
 | ☑      |	[Investigating Windows](Write-ups/InvestigatingWindows.md)                                                                       | Easy
