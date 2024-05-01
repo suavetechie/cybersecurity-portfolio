@@ -1,0 +1,30 @@
+# Hack The Box Academy
+
+Notes for modules on [Hack The Box Academy](https://academy.hackthebox.com/):
+
+* [Attacking Web Apps with ffuf](Write-ups/ffuf.md)
+* [Bash Scripting](Write-ups/Bash.md)
+* [Brief Intro to Hardware Attacks](Write-ups/HardwareAttacks.md)
+* [Broken Authentication](Write-ups/BrokenAuthentication.md)
+* [Command Injections](Write-ups/CommandInjections.md)
+* [Cracking Passwords with Hashcat](Write-ups/hashcat.md)
+* [Cross-Site Scripting (Write-ups/XSS)](Write-ups/XSS.md)
+* [File Inclusion](Write-ups/FileInclusion.md)
+* [File Transfers](Write-ups/FileTransfers.md)
+* [File Upload Attacks](Write-ups/FileUpload.md)
+* [Hacking WordPress](Write-ups/WordPress.md)
+* [Information Gathering - Web](Write-ups/InfoWeb.md)
+* [Intro to Network Traffic Analysis](Write-ups/NetworkTrafficIntro.md)
+* [Introduction to Networking](Write-ups/IntroNetworking.md)
+* [Javascript Deobfuscation](Write-ups/JSDeobfuscation.md)
+* [Login Brute Forcing](Write-ups/LoginBruteForce.md)
+* [Network Enumeration with nmap](Write-ups/nmap.md)
+* [Server-Side Attacks](Write-ups/ServerSide.md)
+* [Session Security](Write-ups/SessionSecurity.md)
+* [SQLi Fundamentals](Write-ups/SQLi.md)
+* [SQLMap Essentials](Write-ups/SQLMap.md)
+* [Using the Metasploit Framework](Write-ups/MetasploitFramework.md)
+* [Vulnerability Assessment](Write-ups/VulnerabilityAssessment.md)
+* [Web Attacks](Write-ups/WebAttacks.md)
+* [Windows Fundamentals](Write-ups/WindowsFundamentals.md)
+
