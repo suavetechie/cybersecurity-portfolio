@@ -8,8 +8,8 @@
 
     * [Bandit](Bandit.md)
 
-    * [Leviathan](Leviathan.md)
-
     * [Krypton](Krypton.md)
+
+    * [Leviathan](Leviathan.md)
 
     * [Natas](Natas.md)
