@@ -6,10 +6,10 @@
 
 * Wargames:
 
-    1. [Bandit](Bandit.md)
+    * [Bandit](Bandit.md)
 
-    2. [Leviathan](Leviathan.md)
+    * [Leviathan](Leviathan.md)
 
-    3. [Krypton](Krypton.md)
+    * [Krypton](Krypton.md)
 
-    4. [Natas](Natas.md)
+    * [Natas](Natas.md)
