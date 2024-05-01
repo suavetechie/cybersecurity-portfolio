@@ -5,7 +5,7 @@ Notes for modules on [Hack The Box Academy](https://academy.hackthebox.com/):
 * [Attacking Web Apps with ffuf](Notes/ffuf.md)
 * [Bash Scripting](Notes/Bash.md)
 * [Brief Intro to Hardware Attacks](Notes/HardwareAttacks.md)
-* [Broken Authentication](Notes/BrokenAuthentication.md)
+* [Broken Authentication](Notes/BrokenAuthentication)
 * [Command Injections](Notes/CommandInjections.md)
 * [Cracking Passwords with Hashcat](Notes/hashcat.md)
 * [Cross-Site Scripting (Notes/XSS)](Notes/XSS.md)
