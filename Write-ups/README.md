@@ -1,4 +1,4 @@
-# Write-ups
+## 📝 Write-ups
 
 * [HackTheBox Academy](HTBAcademy/README.md)
 
@@ -11,4 +11,8 @@
 * [PortSwigger - Web Security Academy](PortSwigger/README.md)
 
 * [TryHackMe](TryHackMe/README.md)
+
+<br>
+
+#### Note: Writeups may contain flags.
 
