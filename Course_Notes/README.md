@@ -1,4 +1,6 @@
-## My Ethical Hacking Course Notes:
+## 📚 My Ethical Hacking Course Notes:
+
+<br>
 
 <details>
 <summary>📜 Certifications</summary>
