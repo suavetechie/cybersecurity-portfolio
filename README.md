@@ -2,7 +2,7 @@
 
 <br>
 
-📚 [Course Notes](CourseNotes)
+📚 [Course Notes](Course_Notes)
 
 <br>
 
