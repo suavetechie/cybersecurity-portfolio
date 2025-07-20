@@ -1,12 +1,22 @@
 # Ethical Hacking
 
-* [Course Notes](Course_Notes)
+<br>
 
-* [Write-ups](Write-ups)
+📚 [Course Notes](Course_Notes)
 
-* [Tools](Tools)
+<br>
 
-* [Other Helpful Resources](Resources)
+📘 [Helpful Resources](Resources)
+
+<br>
+
+🔧 [Tools](Tools)
+
+<br>
+
+📝 [Write-ups](Write-ups)
+
+<br>
 
 * My notes on Ethical Hacking:
 
