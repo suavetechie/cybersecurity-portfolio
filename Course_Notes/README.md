@@ -1,9 +1,9 @@
-## 📚 My Ethical Hacking Course Notes:
+# 📚 My Ethical Hacking Course Notes:
 
 <br>
 
 <details>
-<summary>📜 Certifications</summary>
+<summary><h2>📜 Certifications</h2></summary>
 
  * [Certified Ethical Hacker v11](Certifications/CEH/README.md)
 
@@ -24,7 +24,7 @@
 <br>
 
 <details>
-<summary>🔓 Ethical Hacking and Penetration Testing</summary>
+<summary><h2>🔓 Ethical Hacking and Penetration Testing</h2></summary>
   
  * [Ethical Hacking From Scratch](EHPT/EthicalHackingFromScratch/README.md)
 
@@ -42,7 +42,7 @@
 
 <details>
 
-<summary>🔍 Linux & Open-Source Intelligence (OSINT)</summary>
+<summary><h2>🔍 Linux & Open-Source Intelligence (OSINT)</h2></summary>
 
  * [Linux 101](Linux&OSINT/Linux101/README.md)
 
@@ -54,7 +54,7 @@
 
 <details>
 
-<summary>🔬 Malware Analysis & Security</summary>
+<summary><h2>🔬 Malware Analysis & Security</h2></summary>
 
  * [Practical Malware Analysis & Triage](MalwareAnalysis/README.md)
   
@@ -64,7 +64,7 @@
 
 <details>
 
-<summary>⬆️ Privilege Escalation & Exploitation</summary>
+<summary><h2>⬆️ Privilege Escalation & Exploitation</h2></summary>
 
  * [Linux Privilege Escalation for Beginners](PrivEsc/LinPrivEsc/README.md)
   
@@ -78,7 +78,7 @@
 
 <details>
 
-<summary>🐍 Python for Ethical Hacking</summary>
+<summary><h2>🐍 Python for Ethical Hacking</h2></summary>
 
  * [Python 101 For Hackers](PythonHacking/Python101/README.md)
   
