@@ -2,7 +2,7 @@
 
 <br>
 
-### 📚 [Course Notes](Course Notes)
+### 📚 [Course Notes](Course-Notes)
 
 <br>
 
