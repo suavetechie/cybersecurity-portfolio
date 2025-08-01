@@ -2,6 +2,8 @@
 
 **Notes for the Open-Source Intelligence (OSINT) Fundamentals Course:**
 
+## Topics:
+
 1. [Introduction](#Introduction)
 2. [OSINT](#OSINT)
 3. [Tools](#Tools)
