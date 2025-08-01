@@ -2,6 +2,8 @@
 
 **Notes for the Linux 101 Course:**
 
+## Topics:
+
 1. [Introduction](#Introduction)
 2. [Filesystem](#Filesystem)
 3. [Users and Groups](#Users-and-Groups)
