@@ -23,5 +23,3 @@ with log.progress("Attempting to crack: {}!\n".format(reqd_hash)) as p:
                 exit()
             attempts += 1
         p.failure("Password hash not found!")
-
-  
