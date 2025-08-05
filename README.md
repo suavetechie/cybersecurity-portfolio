@@ -2,19 +2,19 @@
 
 <br>
 
-## 📚 [Course Notes](Course_Notes)
+### 📚 [Course Notes](Course_Notes)
 
 <br>
 
-## 📘 [Helpful Resources](Resources)
+### 📘 [Helpful Resources](Resources)
 
 <br>
 
-## 🔧 [Tools](Tools)
+### 🔧 [Tools](Tools)
 
 <br>
 
-## 📝 [Write-ups](Write-ups)
+### 📝 [Write-ups](Write-ups)
 
 <br>
 
