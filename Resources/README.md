@@ -1,4 +1,4 @@
-## 📘 Helpful Resources
+# 📘 Helpful Resources
 
 <details>
 <summary><h2>🔍 Reconnaissance & Information Gathering</h2></summary>
