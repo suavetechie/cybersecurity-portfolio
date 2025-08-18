@@ -10,7 +10,7 @@
 
 <br>
 
-### 🔧 [Tools](Tools)
+### 💻 [Projects](Projects)
 
 <br>
 
