@@ -24,9 +24,9 @@
 <details>
 <summary><h2>📝 Scripts</h2></summary>
 
-* [Buffer Overflow](Scripts/buffer_overflow.py)
+* [Buffer Overflow](Scripts/buffer-overflow.py)
 * [DNS Spoofing Script](Scripts/dns-spoofing.py)
-* [Encrypted Bind Shell](Scripts/encrypted_bind_shell.py)
+* [Encrypted Bind Shell](Scripts/encrypted-bind-shell.py)
 * [Exploiting a Restricted SQL Injection](Scripts/restricted-sql-injection.py)
 * [Exploiting a SQL Injection](Scripts/sql-injection.py)
 * [File Integrity Checker](Scripts/file-integrity-checker.py)
@@ -39,8 +39,8 @@
 * [Phishing Campaign Simulation](Scripts/phishing-campaign.py)
 * [Phishing Website Generator]()
 * [Port Scanner](Scripts/port-scanner.py)
-* [Process Creation & Shellcode Execution](Scripts/proc_shellcode.py)
-* [Remote DLL Injection](Scripts/remote_dll_injection.py)
+* [Process Creation & Shellcode Execution](Scripts/proc-shellcode.py)
+* [Remote DLL Injection](Scripts/remote-dll-injection.py)
 * [SHA256 Password Cracking](Scripts/sha256-cracking.py)
 * [SSH Login Brute Forcing](Scripts/ssh-bruteforce.py)
 * [URL Shortener with Security Features](Scripts/url-shortner.py)
