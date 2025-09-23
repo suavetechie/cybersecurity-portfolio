@@ -24,6 +24,7 @@
 <details>
 <summary><h2>📝 Scripts</h2></summary>
 
+* [AutoIt Download and Execute Payload](autoit-download-and-execute.txt)
 * [Buffer Overflow](Scripts/buffer-overflow.py)
 * [DNS Spoofing Script](Scripts/dns-spoofing.py)
 * [Encrypted Bind Shell](Scripts/encrypted-bind-shell.py)
