@@ -24,8 +24,11 @@
 <details>
 <summary><h2>📝 Scripts</h2></summary>
 
+* [ARP Spoof Detector](Scripts/arp-spoof-detector.py)
+* [ARP Spoofer](Scripts/arp-spoofer.py)
 * [AutoIt Download and Execute Payload](Scripts/autoit-download-and-execute.txt)
 * [Buffer Overflow](Scripts/buffer-overflow.py)
+* [Code Injector](Scripts/code-injector.py)
 * [DNS Spoofer](Scripts/dns-spoofer.py)
 * [Encrypted Bind Shell](Scripts/encrypted-bind-shell.py)
 * [File Integrity Checker](Scripts/file-integrity-checker.py)
@@ -33,6 +36,7 @@
 * [Keylogging a System](Scripts/keylogger.py)
 * [MAC Changer](Scripts/mac-changer.py)
 * [Malware Analysis](Scripts/malware-analysis.py)
+* [Network Scanner](Scripts/network-scanner.py)
 * [Packet Sniffer](Scripts/packet-sniffer.py)
 * [Password Brute Forcing](Scripts/password-bruteforce.py)
 * [Password Generator](Scripts/password-generator.py)
@@ -49,10 +53,6 @@
 * [Web Login Form Brute Forcing](Scripts/weblogin-bruteforce.py)
 * [Web Scraper](Scripts/web-scraper.py)
 * [Wi-Fi Deauthentication Attack](Scripts/wifi-deauth.py)
-* []()
-* []()
-* []()
-* []()
 
 </details>
 
