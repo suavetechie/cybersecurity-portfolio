@@ -31,34 +31,40 @@
 * [Code Injector](Scripts/code-injector.py)
 * [DNS Spoofer](Scripts/dns-spoofer.py)
 * [Encrypted Bind Shell](Scripts/encrypted-bind-shell.py)
-* [File Integrity Checker](Scripts/file-integrity-checker.py)
-* [Keylogger with GUI](Scripts/keylogger-gui.py)
 * [Keylogging a System](Scripts/keylogger.py)
 * [MAC Changer](Scripts/mac-changer.py)
-* [Malware Analysis](Scripts/malware-analysis.py)
 * [Network Scanner](Scripts/network-scanner.py)
 * [Packet Sniffer](Scripts/packet-sniffer.py)
-* [Password Brute Forcing](Scripts/password-bruteforce.py)
-* [Password Generator](Scripts/password-generator.py)
-* [Phishing Campaign Simulation](Scripts/phishing-campaign.py)
-* [Phishing Website Generator]()
-* [Port Scanner](Scripts/port-scanner.py)
 * [Process Creation & Shellcode Execution](Scripts/proc-shellcode.py)
 * [Remote DLL Injection](Scripts/remote-dll-injection.py)
 * [Restricted SQL Injection](Scripts/restricted-sql-injection.py)
 * [SHA256 Password Cracking](Scripts/sha256-cracking.py)
 * [SQL Injection](Scripts/sql-injection.py)
 * [SSH Login Brute Forcing](Scripts/ssh-bruteforce.py)
-* [URL Shortener with Security Features](Scripts/url-shortener.py)
 * [Web Login Form Brute Forcing](Scripts/weblogin-bruteforce.py)
-* [Web Scraper](Scripts/web-scraper.py)
-* [Wi-Fi Deauthentication Attack](Scripts/wifi-deauth.py)
 
 </details>
 
 
 
 <!--
+
+
+
+* [File Integrity Checker](Scripts/file-integrity-checker.py)
+* [Keylogger with GUI](Scripts/keylogger-gui.py)
+* [Malware Analysis](Scripts/malware-analysis.py)
+* [Password Brute Forcing](Scripts/password-bruteforce.py)
+* [Password Generator](Scripts/password-generator.py)
+* [Phishing Campaign Simulation](Scripts/phishing-campaign.py)
+* [Phishing Website Generator]()
+* [Port Scanner](Scripts/port-scanner.py)
+* [URL Shortener with Security Features](Scripts/url-shortener.py)
+* [Web Scraper](Scripts/web-scraper.py)
+* [Wi-Fi Deauthentication Attack](Scripts/wifi-deauth.py)
+
+
+
 
 
 * [SSH Login Brute Forcing](ssh-bruteforce.py)
