@@ -34,6 +34,7 @@
 * [Keylogging a System](Scripts/keylogger.py)
 * [MAC Changer](Scripts/mac-changer.py)
 * [Network Scanner](Scripts/network-scanner.py)
+* [OSINT Automation](Scripts/osint-automation.sh)
 * [Packet Sniffer](Scripts/packet-sniffer.py)
 * [Process Creation & Shellcode Execution](Scripts/proc-shellcode.py)
 * [Remote DLL Injection](Scripts/remote-dll-injection.py)
