@@ -5,7 +5,7 @@
 <details>
 <summary><h2>🛡️ Home Labs</h2></summary>
 
-* [Active Directory](HomeLabs/ActiveDirectory/README.md)
+* [Home Lab 1](HomeLabs/HomeLab1/README.md)
 * []()
 * []()
 * []()
