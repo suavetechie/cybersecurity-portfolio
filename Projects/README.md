@@ -33,7 +33,7 @@
 * [Encrypted Bind Shell](Scripts/encrypted-bind-shell.py)
 * [Keylogging a System](Scripts/keylogger.py)
 * [MAC Changer](Scripts/mac-changer.py)
-* [Malware Analysis](malware-analysis.py)
+* [Malware Analysis](Scripts/malware-analysis.py)
 * [Network Scanner](Scripts/network-scanner.py)
 * [OSINT Automation](Scripts/osint-automation.sh)
 * [Packet Sniffer](Scripts/packet-sniffer.py)
