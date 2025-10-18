@@ -1,4 +1,6 @@
-## 📝 Write-ups
+# 📝 Write-ups
+
+<br>
 
 * [HackTheBox Academy](HTBAcademy/README.md)
 
