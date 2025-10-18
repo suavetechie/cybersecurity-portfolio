@@ -10,7 +10,7 @@
 
 * [picoCTF](picoCTF/README.md)
 
-* [PortSwigger - Web Security Academy](PortSwigger/README.md)
+<!-- * [PortSwigger - Web Security Academy](PortSwigger/README.md) -->
 
 * [TryHackMe](TryHackMe/README.md)
 
