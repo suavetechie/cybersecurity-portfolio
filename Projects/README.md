@@ -5,7 +5,7 @@
 <details>
 <summary><h2>🛡️ Home Labs</h2></summary>
 
-* [Home Lab 1](HomeLabs/HomeLab1/README.md)
+* [Intrusion Detection and Monitoring Home Lab](HomeLabs/HomeLab1/README.md)
 * []()
 * []()
 * []()
