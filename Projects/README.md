@@ -5,14 +5,14 @@
 <details>
 <summary><h2>🛡️ Home Labs</h2></summary>
 
-* [Intrusion Detection and Monitoring](HomeLabs/HomeLab1/README.md)
+<!--
 * []()
 * []()
 * []()
 * []()
 * []()
 * []()
-
+-->
 
 
 </details>
@@ -23,6 +23,16 @@
 
 <details>
 <summary><h2>📝 Scripts</h2></summary>
+
+
+
+</details>
+
+
+
+<!--
+
+* [Intrusion Detection and Monitoring](HomeLabs/HomeLab1/README.md)
 
 * [ARP Spoof Detector](Scripts/arp-spoof-detector.py)
 * [ARP Spoofer](Scripts/arp-spoofer.py)
@@ -45,13 +55,6 @@
 * [SQL Injection](Scripts/sql-injection.py)
 * [SSH Login Brute Forcing](Scripts/ssh-bruteforce.py)
 * [Web Login Form Brute Forcing](Scripts/weblogin-bruteforce.py)
-
-</details>
-
-
-
-<!--
-
 
 
 * [File Integrity Checker](Scripts/file-integrity-checker.py)
@@ -113,3 +116,7 @@
 []()
 []()
 []()
+
+
+
+-->
