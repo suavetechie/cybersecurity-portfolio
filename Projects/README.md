@@ -5,11 +5,13 @@
 <details>
 <summary><h2>🛡️ Home Labs</h2></summary>
 
+
+* [Access Lifecycle Management](Homelabs/access-lifecycle-management.md)
+* [AWS Cloud Hardening](Homelabs/aws-cloud-hardening.md)
+* [Network Segmentation](Homelabs/network-segmentation.md)
+* [Windows Domain Hardening](Homelabs/windows-domain-hardening.md)
+
 <!--
-* []()
-* []()
-* []()
-* []()
 * []()
 * []()
 -->
