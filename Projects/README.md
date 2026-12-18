@@ -26,7 +26,11 @@
 <details>
 <summary><h2>📝 Scripts</h2></summary>
 
-
+* [Detect Encoded Powershell](Scripts/encoded-powershell-detection.md)
+* [Linux USB Mass Storage Insertion Detection](Scripts/linux-usb-monitoring.md)
+* [VirusTotal File Hash Reputation Enrichment](Scripts/virustotal-hash-enrichment.md)
+* [Windows Host Isolation and User Quarantine](Scripts/windows-host-containment.md)
+* [Windows Suspicious Activity Detection](Scripts/windows-activity-detection.md)
 
 </details>
 
