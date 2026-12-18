@@ -5,7 +5,7 @@
 <details>
 <summary><h2>📜 Certifications</h2></summary>
 
- * [Certified Ethical Hacker v11](Certifications/CEH/README.md)
+<!-- * [Certified Ethical Hacker v11](Certifications/CEH/README.md) -->
 
  * [Cisco 200-301 CCNA](Certifications/200-301/README.md)
   
